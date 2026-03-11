@@ -9,8 +9,13 @@ const routes: Array<RouteRecordRaw> = [
   },
   {
     path: '/home',
-    name: 'Home',
+    name: 'principal',
     component: HomePage
+  },
+  {
+    path: '/tarefas',
+    name: 'tarefas',
+    component: () => import('../views/TarefasPage.vue')
   }
 ]
 
