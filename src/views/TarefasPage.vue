@@ -17,6 +17,10 @@
             class="input-tarefa"
           />
           <button @click="adicionarTarefa" class="btn-adicionar">➕</button>
+          
+          
+          <button onclick="window.location.href='/'" class="back-button">Voltar para Página Inicial</button>
+
         </div>
 
         <div v-if="tarefas.length === 0" class="vazio">
@@ -179,6 +183,20 @@ const removerTarefa = (index: number) => {
   padding: 40px 20px;
   color: #999;
   font-size: 18px;
+}
+.back-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
 }
 </style>
 

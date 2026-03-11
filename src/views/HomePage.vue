@@ -2,7 +2,7 @@
   <ion-page>
     <ion-header :translucent="true">
       <ion-toolbar>
-        <ion-title>🍕 Davi Gulosão</ion-title>
+        <ion-title> Teste Trabalho - Tarefas</ion-title>
       </ion-toolbar>
     </ion-header>
 
@@ -14,11 +14,10 @@
       </ion-header>
 
       <div id="container">
-        <div class="emoji">🤤</div>
-        <strong>Davi Gulosão Premium</strong>
-        <p>Descubra as melhores receitas, dicas culinários e recomendações incríveis</p>
+        <div class="emoji"></div>
+        <strong>Coloque suas tarefas</strong>
+        <p>Coloque suas tarefas do dia a dia</p>
         <div class="botoes">
-          <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">🍽️ Explorar Receitas</a>
           <button @click="router.push('/tarefas')" class="btn-tarefas">📋 Minhas Tarefas</button>
         </div>
       </div>
